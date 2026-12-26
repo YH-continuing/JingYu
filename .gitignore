@@ -1,0 +1,21 @@
+# Local builds and packaging tools
+*.exe
+*.pdb
+*.zip
+*.tmp
+__pycache__/
+setup4/tools/
+setup4/sandbox/
+
+# UI snapshots, test records and exports
+v4/*.png
+!v4/logo.png
+v4/testdata/
+v4/integration-settings.txt
+v4/apps*.txt
+v4/studio-*.json*
+v4/pending-*.json*
+windowtest/isolated_*/
+recovery4/case-*/
+*.jyr
+*.csv
